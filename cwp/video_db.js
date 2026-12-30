@@ -821,6 +821,16 @@ class VideoDb {
 		vid.add('17:05', 'lesnik - dont be afraid of me')
 		vid.add('18:18', 'Purple Motion - Death Rally Track 1 "hispeed"')
 		
+		vid = new Video('Best of Modarchive 2000', 'boma-2000', '5IST2dl-JpM')
+		col.add(vid)
+		vid.add('00:00', 'mantronix - necroscope')
+		vid.add('02:00', 'marquel - destiny of music')
+		vid.add('04:21', 'chavez - flowerpower')
+		vid.add('06:06', 'loonie - biohazard')
+		vid.add('10:24', 'Jeroen Tel - Deadline')
+		vid.add('14:35', 'maktone - class installer 02')
+		vid.add('16:14', 'Reptile & Sky - Outrun 2000 rmx')
+		
 		// ---------------------------------------------------------------------------------------------------- MONTHLY
 		
 		col = new VideoCollection('Best of Modarchive: Monthly')
